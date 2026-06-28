@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "howItWorks": "How it works",
+    "features": "Features",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Designed for rural municipalities in Asturias",
+    "title": "Turn your municipality into a digital tourist destination",
+    "subtitle": "Routes with AI-generated audio guides in 3 languages, ready in minutes.",
+    "ctaPrimary": "Request free demo",
+    "ctaSecondary": "See how it works"
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "In three simple steps, your municipality has a professional tourism app",
+    "step1Title": "Describe your places",
+    "step1Desc": "The municipality lists its points of interest",
+    "step2Title": "AI generates the content",
+    "step2Desc": "Texts, images and audio guides in 3 languages automatically",
+    "step3Title": "Visitors enjoy it",
+    "step3Desc": "Mobile app ready to download, with offline mode included"
+  },
+  "features": {
+    "title": "Everything your municipality needs",
+    "subtitle": "A complete platform to modernize rural tourism",
+    "f1Title": "Interactive map routes",
+    "f1Desc": "Polylines on OpenStreetMap, step-by-step navigation",
+    "f2Title": "AI audio guides",
+    "f2Desc": "Narration in Spanish, English and German with natural voices",
+    "f3Title": "Native mobile app",
+    "f3Desc": "iOS and Android, offline mode for areas without coverage",
+    "f4Title": "Management panel",
+    "f4Desc": "Own CMS for the municipality, no technical knowledge required",
+    "f5Title": "Multilingual",
+    "f5Desc": "Content generated and translated automatically by GPT-4o",
+    "f6Title": "Analytics",
+    "f6Desc": "Views, audio plays and favorites per route"
+  },
+  "plans": {
+    "title": "Plans & pricing",
+    "subtitle": "Start free, grow without limits",
+    "popular": "Most popular",
+    "p1Name": "Pilot",
+    "p1Price": "Free",
+    "p1Period": "",
+    "p1Features": ["1 route", "Up to 8 markers", "3 languages", "Support included"],
+    "p2Name": "Basic",
+    "p2Price": "€149",
+    "p2Period": "/month",
+    "p2Features": ["Unlimited routes", "All languages", "Basic analytics", "Priority support"],
+    "p3Name": "Pro",
+    "p3Price": "€299",
+    "p3Period": "/month",
+    "p3Features": ["Everything in Basic", "Premium voices (ElevenLabs)", "Advanced analytics", "Municipal website integration"],
+    "cta": "Request access"
+  },
+  "contact": {
+    "title": "Let's talk",
+    "subtitle": "Tell us about your municipality and we'll prepare a demo within 24h",
+    "name": "Name",
+    "municipality": "Municipality name",
+    "email": "Email",
+    "message": "Message",
+    "messagePlaceholder": "Tell us about your municipality and what you'd like to achieve...",
+    "submit": "Send request"
+  },
+  "footer": {
+    "tagline": "The digital rural tourism platform for Asturias",
+    "madeIn": "Built in Asturias, for Asturias",
+    "privacy": "Privacy policy",
+    "contact": "Contact"
+  }
+}

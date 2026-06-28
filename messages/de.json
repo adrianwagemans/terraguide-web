@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "howItWorks": "So funktioniert es",
+    "features": "Funktionen",
+    "plans": "Preise",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "badge": "Entwickelt für ländliche Gemeinden in Asturien",
+    "title": "Machen Sie Ihre Gemeinde zu einem digitalen Touristenziel",
+    "subtitle": "Routen mit KI-generierten Audioguides in 3 Sprachen, in Minuten bereit.",
+    "ctaPrimary": "Kostenlose Demo anfragen",
+    "ctaSecondary": "So funktioniert es"
+  },
+  "howItWorks": {
+    "title": "So funktioniert es",
+    "subtitle": "In drei einfachen Schritten hat Ihre Gemeinde eine professionelle Tourismus-App",
+    "step1Title": "Beschreiben Sie Ihre Orte",
+    "step1Desc": "Die Gemeinde gibt ihre Sehenswürdigkeiten an",
+    "step2Title": "KI erstellt den Inhalt",
+    "step2Desc": "Texte, Bilder und Audioguides in 3 Sprachen automatisch",
+    "step3Title": "Besucher genießen es",
+    "step3Desc": "Mobile App zum Download bereit, mit Offline-Modus"
+  },
+  "features": {
+    "title": "Alles was Ihre Gemeinde braucht",
+    "subtitle": "Eine vollständige Plattform zur Modernisierung des Landtourismus",
+    "f1Title": "Interaktive Kartenrouten",
+    "f1Desc": "Polylinien auf OpenStreetMap, Schritt-für-Schritt-Navigation",
+    "f2Title": "KI-Audioguides",
+    "f2Desc": "Erzählung auf Spanisch, Englisch und Deutsch mit natürlichen Stimmen",
+    "f3Title": "Native mobile App",
+    "f3Desc": "iOS und Android, Offline-Modus für Gebiete ohne Empfang",
+    "f4Title": "Verwaltungspanel",
+    "f4Desc": "Eigenes CMS für die Gemeinde, keine technischen Kenntnisse erforderlich",
+    "f5Title": "Mehrsprachig",
+    "f5Desc": "Inhalte automatisch von GPT-4o generiert und übersetzt",
+    "f6Title": "Analysen",
+    "f6Desc": "Aufrufe, Audiowiedergaben und Favoriten pro Route"
+  },
+  "plans": {
+    "title": "Pläne & Preise",
+    "subtitle": "Kostenlos starten, unbegrenzt wachsen",
+    "popular": "Am beliebtesten",
+    "p1Name": "Pilot",
+    "p1Price": "Kostenlos",
+    "p1Period": "",
+    "p1Features": ["1 Route", "Bis zu 8 Marker", "3 Sprachen", "Support inklusive"],
+    "p2Name": "Basis",
+    "p2Price": "€149",
+    "p2Period": "/Monat",
+    "p2Features": ["Unbegrenzte Routen", "Alle Sprachen", "Basis-Analysen", "Prioritäts-Support"],
+    "p3Name": "Pro",
+    "p3Price": "€299",
+    "p3Period": "/Monat",
+    "p3Features": ["Alles aus Basis", "Premium-Stimmen (ElevenLabs)", "Erweiterte Analysen", "Integration der Gemeindewebsite"],
+    "cta": "Zugang anfragen"
+  },
+  "contact": {
+    "title": "Sprechen wir",
+    "subtitle": "Erzählen Sie uns von Ihrer Gemeinde und wir bereiten eine Demo innerhalb von 24h vor",
+    "name": "Name",
+    "municipality": "Name der Gemeinde",
+    "email": "E-Mail",
+    "message": "Nachricht",
+    "messagePlaceholder": "Erzählen Sie uns von Ihrer Gemeinde und was Sie erreichen möchten...",
+    "submit": "Anfrage senden"
+  },
+  "footer": {
+    "tagline": "Die digitale Landtourismus-Plattform für Asturien",
+    "madeIn": "Entwickelt in Asturien, für Asturien",
+    "privacy": "Datenschutzerklärung",
+    "contact": "Kontakt"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "howItWorks": "Cómo funciona",
+    "features": "Características",
+    "plans": "Planes",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "badge": "Diseñado para municipios rurales de Asturias",
+    "title": "Convierte tu municipio en un destino turístico digital",
+    "subtitle": "Rutas con audioguías en 3 idiomas, generadas por IA, listas en minutos.",
+    "ctaPrimary": "Solicitar demo gratuita",
+    "ctaSecondary": "Ver cómo funciona"
+  },
+  "howItWorks": {
+    "title": "Cómo funciona",
+    "subtitle": "En tres pasos sencillos, tu municipio tiene una app turística profesional",
+    "step1Title": "Describe tus lugares",
+    "step1Desc": "El ayuntamiento indica los puntos de interés del municipio",
+    "step2Title": "La IA genera el contenido",
+    "step2Desc": "Textos, imágenes y audioguías en 3 idiomas automáticamente",
+    "step3Title": "Tus visitantes lo disfrutan",
+    "step3Desc": "App móvil lista para descargar, con modo offline incluido"
+  },
+  "features": {
+    "title": "Todo lo que necesita tu municipio",
+    "subtitle": "Una plataforma completa para modernizar el turismo rural",
+    "f1Title": "Rutas con mapa interactivo",
+    "f1Desc": "Polylines sobre OpenStreetMap, navegación paso a paso",
+    "f2Title": "Audioguías por IA",
+    "f2Desc": "Narración en español, inglés y alemán con voces naturales",
+    "f3Title": "App móvil nativa",
+    "f3Desc": "iOS y Android, modo offline para zonas sin cobertura",
+    "f4Title": "Panel de gestión",
+    "f4Desc": "CMS propio para el ayuntamiento, sin conocimientos técnicos",
+    "f5Title": "Multiidioma",
+    "f5Desc": "Contenido generado y traducido automáticamente por GPT-4o",
+    "f6Title": "Analíticas",
+    "f6Desc": "Visualizaciones, reproducciones de audio y favoritos por ruta"
+  },
+  "plans": {
+    "title": "Planes y precios",
+    "subtitle": "Empieza gratis, crece sin límites",
+    "popular": "Más popular",
+    "p1Name": "Piloto",
+    "p1Price": "Gratis",
+    "p1Period": "",
+    "p1Features": ["1 ruta", "Hasta 8 markers", "3 idiomas", "Soporte incluido"],
+    "p2Name": "Básico",
+    "p2Price": "€149",
+    "p2Period": "/mes",
+    "p2Features": ["Rutas ilimitadas", "Todos los idiomas", "Analíticas básicas", "Soporte prioritario"],
+    "p3Name": "Pro",
+    "p3Price": "€299",
+    "p3Period": "/mes",
+    "p3Features": ["Todo lo anterior", "Voces premium (ElevenLabs)", "Analíticas avanzadas", "Integración con web municipal"],
+    "cta": "Solicitar acceso"
+  },
+  "contact": {
+    "title": "¿Hablamos?",
+    "subtitle": "Cuéntanos tu municipio y te preparamos una demo en 24h",
+    "name": "Nombre",
+    "municipality": "Nombre del municipio",
+    "email": "Email",
+    "message": "Mensaje",
+    "messagePlaceholder": "Cuéntanos sobre tu municipio y qué te gustaría conseguir...",
+    "submit": "Enviar solicitud"
+  },
+  "footer": {
+    "tagline": "La plataforma de turismo rural digital para Asturias",
+    "madeIn": "Desarrollado en Asturias, para Asturias",
+    "privacy": "Política de privacidad",
+    "contact": "Contacto"
+  }
+}
