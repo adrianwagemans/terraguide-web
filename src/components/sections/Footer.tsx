@@ -1,8 +1,11 @@
 'use client'
 import { useTranslations } from 'next-intl'
+import { useParams } from 'next/navigation'
+import Link from 'next/link'
 
 export default function Footer() {
   const t = useTranslations('footer')
+  const { locale } = useParams<{ locale: string }>()
 
   return (
     <footer className="bg-gray-900 text-gray-400 py-12">
@@ -14,9 +17,9 @@ export default function Footer() {
             <div className="text-xs mt-2 text-green-500">{t('madeIn')}</div>
           </div>
           <div className="flex gap-6 text-sm">
-            <a href="#" className="hover:text-white transition-colors">
+            <Link href={`/${locale}/privacy`} className="hover:text-white transition-colors">
               {t('privacy')}
-            </a>
+            </Link>
             <a href="#contact" className="hover:text-white transition-colors">
               {t('contact')}
             </a>
